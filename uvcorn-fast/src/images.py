@@ -1,0 +1,10 @@
+from imagekitio import ImageKit
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+imagekit = ImageKit(
+    private_key=os.getenv("IMAGEKIT_PRIVATE_KEY"),
+)
+
